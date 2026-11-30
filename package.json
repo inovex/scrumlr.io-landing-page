@@ -11,7 +11,7 @@
     "lint": "eslint . --ext .js,.ts,.astro"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.11",
+    "@astrojs/node": "^11.1.14",
     "@astrojs/react": "^7.1.9",
     "@directus/sdk": "^27.1.0",
     "@uidotdev/usehooks": "^2.4.1",
