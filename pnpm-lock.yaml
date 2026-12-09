@@ -171,7 +171,7 @@ importers:
         version: 11.1.14(astro@7.4.13(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(supports-color@8.1.1)
       '@astrojs/react':
         specifier: ^7.1.9
-        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       '@directus/sdk':
         specifier: ^27.1.0
         version: 27.1.0
@@ -192,14 +192,14 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-spring-carousel:
         specifier: ^2.0.19
-        version: 2.0.19(react-dom@19.3.1(react@19.3.1))(react-spring@9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3))(react@19.3.1)
+        version: 2.0.19(react-dom@19.3.1(react@19.3.1))(react-spring@9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3))(react@19.3.1)
     devDependencies:
       '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.3
+        version: 19.3.3
       '@types/react-dom':
         specifier: ^19.3.0
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       '@typescript-eslint/parser':
         specifier: ^8.72.2
         version: 8.72.2(eslint@9.39.4(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.1.3)
@@ -2351,8 +2351,8 @@ packages:
     peerDependencies:
       '@types/react': '*'
 
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
   '@types/stack-utils@2.0.3':
     resolution: {integrity: sha512-9aEbYZ3TbYMznPdcdr3SmIrLXwC/AKZXQeCf9Pgao5CKb8CyHuEX5jzWPTkvregvhRJHcpRO6BFoGW9ycaOkYw==}
@@ -5650,12 +5650,12 @@ snapshots:
     dependencies:
       prismjs: 1.30.0
 
-  '@astrojs/react-renderer@0.1.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))':
+  '@astrojs/react-renderer@0.1.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.13.2
       '@astrojs/runtime': 0.1.1
-      '@types/react': 19.3.0
-      '@types/react-dom': 19.3.0(@types/react@19.3.0)
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
       '@vitejs/plugin-react': 6.3.0(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -5666,12 +5666,12 @@ snapshots:
       - oxc-transform-react
       - vite
 
-  '@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))':
+  '@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))':
     dependencies:
       '@astrojs/internal-helpers': 0.13.2
-      '@astrojs/react-renderer': 0.1.3(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
-      '@types/react': 19.3.0
-      '@types/react-dom': 19.3.0(@types/react@19.3.0)
+      '@astrojs/react-renderer': 0.1.3(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
       '@vitejs/plugin-react': 6.3.0(vite@8.3.8(@types/node@26.6.3)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -7800,7 +7800,7 @@ snapshots:
       '@react-spring/types': 9.7.5
       react: 19.3.1
 
-  '@react-spring/konva@9.7.5(konva@9.2.3)(react-konva@18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@react-spring/konva@9.7.5(konva@9.2.3)(react-konva@18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@react-spring/animated': 9.7.5(react@19.3.1)
       '@react-spring/core': 9.7.5(react@19.3.1)
@@ -7808,7 +7808,7 @@ snapshots:
       '@react-spring/types': 9.7.5
       konva: 9.2.3
       react: 19.3.1
-      react-konva: 18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-konva: 18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
   '@react-spring/native@9.7.5(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)':
     dependencies:
@@ -7827,13 +7827,13 @@ snapshots:
       '@react-spring/types': 9.7.5
       react: 19.3.1
 
-  '@react-spring/three@9.7.5(@react-three/fiber@8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(react@19.3.1)(three@0.159.0)':
+  '@react-spring/three@9.7.5(@react-three/fiber@8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(react@19.3.1)(three@0.159.0)':
     dependencies:
       '@react-spring/animated': 9.7.5(react@19.3.1)
       '@react-spring/core': 9.7.5(react@19.3.1)
       '@react-spring/shared': 9.7.5(react@19.3.1)
       '@react-spring/types': 9.7.5
-      '@react-three/fiber': 8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0)
+      '@react-three/fiber': 8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0)
       react: 19.3.1
       three: 0.159.0
 
@@ -7859,14 +7859,14 @@ snapshots:
       react-zdog: 1.2.2
       zdog: 1.1.3
 
-  '@react-three/fiber@8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0)':
+  '@react-three/fiber@8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@types/react-reconciler': 0.26.7
       '@types/webxr': 0.5.24
       base64-js: 1.5.1
       buffer: 6.0.3
-      its-fine: 1.2.5(@types/react@19.3.0)(react@19.3.1)
+      its-fine: 1.2.5(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
       react-reconciler: 0.27.0(react@19.3.1)
       react-use-measure: 2.1.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -8161,19 +8161,19 @@ snapshots:
     dependencies:
       undici-types: 8.9.0
 
-  '@types/react-dom@19.3.0(@types/react@19.3.0)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   '@types/react-reconciler@0.26.7':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react-reconciler@0.28.9(@types/react@19.3.0)':
+  '@types/react-reconciler@0.28.9(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.3
 
@@ -9816,9 +9816,9 @@ snapshots:
 
   isobject@3.0.1: {}
 
-  its-fine@1.2.5(@types/react@19.3.0)(react@19.3.1):
+  its-fine@1.2.5(@types/react@19.3.3)(react@19.3.1):
     dependencies:
-      '@types/react-reconciler': 0.28.9(@types/react@19.3.0)
+      '@types/react-reconciler': 0.28.9(@types/react@19.3.3)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -10816,10 +10816,10 @@ snapshots:
 
   react-is@18.3.1: {}
 
-  react-konva@18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-konva@18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@types/react-reconciler': 0.28.9(@types/react@19.3.0)
-      its-fine: 1.2.5(@types/react@19.3.0)(react@19.3.1)
+      '@types/react-reconciler': 0.28.9(@types/react@19.3.3)
+      its-fine: 1.2.5(@types/react@19.3.3)(react@19.3.1)
       konva: 9.2.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -10895,21 +10895,21 @@ snapshots:
       react: 19.3.1
       react-is: 18.3.1
 
-  react-spring-carousel@2.0.19(react-dom@19.3.1(react@19.3.1))(react-spring@9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3))(react@19.3.1):
+  react-spring-carousel@2.0.19(react-dom@19.3.1(react@19.3.1))(react-spring@9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3))(react@19.3.1):
     dependencies:
       '@use-gesture/react': 10.3.1(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-spring: 9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3)
+      react-spring: 9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3)
       rxjs: 7.8.2
       screenfull: 5.2.0
 
-  react-spring@9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3):
+  react-spring@9.7.3(@react-three/fiber@8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react-konva@18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react-zdog@1.2.2)(react@19.3.1)(three@0.159.0)(zdog@1.1.3):
     dependencies:
       '@react-spring/core': 9.7.5(react@19.3.1)
-      '@react-spring/konva': 9.7.5(konva@9.2.3)(react-konva@18.2.10(@types/react@19.3.0)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@react-spring/konva': 9.7.5(konva@9.2.3)(react-konva@18.2.10(@types/react@19.3.3)(konva@9.2.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@react-spring/native': 9.7.5(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)
-      '@react-spring/three': 9.7.5(@react-three/fiber@8.15.12(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(react@19.3.1)(three@0.159.0)
+      '@react-spring/three': 9.7.5(@react-three/fiber@8.15.12(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.72.7(@babel/core@7.29.0(supports-color@8.1.1))(@babel/preset-env@7.23.5(@babel/core@7.29.0(supports-color@8.1.1))(supports-color@8.1.1))(react@19.3.1)(supports-color@8.1.1))(react@19.3.1)(three@0.159.0))(react@19.3.1)(three@0.159.0)
       '@react-spring/web': 9.7.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@react-spring/zdog': 9.7.5(react-dom@19.3.1(react@19.3.1))(react-zdog@1.2.2)(react@19.3.1)(zdog@1.1.3)
       react: 19.3.1
