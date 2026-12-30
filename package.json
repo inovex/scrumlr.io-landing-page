@@ -22,7 +22,7 @@
     "react-spring-carousel": "^2.0.19"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/parser": "^8.74.0",
     "eslint": "^9.39.2",
